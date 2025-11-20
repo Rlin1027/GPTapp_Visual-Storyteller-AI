@@ -1,0 +1,5 @@
+{
+  "name": "Visual Storyteller AI",
+  "description": "Upload an image to generate an atmospheric story opening, narrated by an expressive AI voice.",
+  "requestFramePermissions": []
+}
